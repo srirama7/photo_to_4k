@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Photo to 4K APK</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+        #qrcode {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+        #qrcode img {
+            border-radius: 10px;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+        .instructions {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        .instructions h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .instructions ol {
+            color: #666;
+            padding-left: 20px;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .note {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #856404;
+        }
+        .github-link {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+        .github-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .github-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Photo to 4K</h1>
+        <p class="subtitle">Scan QR code to download the app</p>
+
+        <div id="qrcode"></div>
+
+        <a href="https://github.com/srirama7/photo_to_4k/releases/latest/download/app-release.apk" class="download-btn">
+            Download APK
+        </a>
+
+        <div class="instructions">
+            <h3>How to install:</h3>
+            <ol>
+                <li>Scan the QR code with your phone camera</li>
+                <li>Tap the link to download the APK</li>
+                <li>Open the downloaded file</li>
+                <li>Allow installation from unknown sources if prompted</li>
+                <li>Tap "Install" and enjoy!</li>
+            </ol>
+        </div>
+
+        <div class="note">
+            <strong>Note:</strong> You may need to enable "Install from unknown sources" in your Android settings.
+        </div>
+
+        <div class="github-link">
+            <a href="https://github.com/srirama7/photo_to_4k/releases" target="_blank">View all releases on GitHub</a>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            new QRCode(document.getElementById('qrcode'), {
+                text: 'https://github.com/srirama7/photo_to_4k/releases/latest/download/app-release.apk',
+                width: 200,
+                height: 200,
+                colorDark: '#000000',
+                colorLight: '#ffffff',
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        };
+    </script>
+</body>
+</html>
